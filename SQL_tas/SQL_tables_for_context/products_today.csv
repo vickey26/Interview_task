@@ -1,0 +1,8 @@
+product_id,product_name,price,status
+1001,Coffee Mug,12.50,ACTIVE
+1002,Laptop Stand,35.00,ACTIVE
+1003,Wireless Mouse,21.99,ACTIVE
+1005,Notebook,4.50,INACTIVE
+1006,Webcam,59.00,ACTIVE
+1007,USB Cable,7.99,ACTIVE
+1008,Desk Lamp,24.00,ACTIVE

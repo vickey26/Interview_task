@@ -1,0 +1,7 @@
+product_id,product_name,price,status
+1001,Coffee Mug,12.50,ACTIVE
+1002,Laptop Stand,38.00,ACTIVE
+1003,Wireless Mouse,19.99,ACTIVE
+1004,Old Keyboard,29.99,DISCONTINUED
+1005,Notebook,4.50,ACTIVE
+1008,Desk Lamp,24.00,ACTIVE

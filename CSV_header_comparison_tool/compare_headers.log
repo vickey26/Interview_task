@@ -1,0 +1,405 @@
+2026-06-24 15:31:47,952 - __main__ - INFO - Starting test suite execution
+2026-06-24 15:31:47,953 - __main__ - INFO - Running 6 tests
+2026-06-24 15:31:47,954 - __main__ - INFO - Starting test: test_different_order
+2026-06-24 15:31:47,954 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,954 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_1.csv
+2026-06-24 15:31:47,954 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,955 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,955 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_2.csv
+2026-06-24 15:31:47,955 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,956 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:31:47,956 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:31:47,956 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:31:47,956 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:31:47,956 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:31:47,957 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:31:47,957 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:31:47,957 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:31:47,958 - __main__ - INFO - Test test_different_order passed
+2026-06-24 15:31:47,958 - __main__ - INFO - Starting test: test_empty_common_headers
+2026-06-24 15:31:47,959 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:31:47,959 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:31:47,959 - __main__ - INFO - Test test_empty_common_headers passed
+2026-06-24 15:31:47,960 - __main__ - INFO - Starting test: test_extra_spaces
+2026-06-24 15:31:47,960 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,960 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_1.csv
+2026-06-24 15:31:47,960 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,961 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,961 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_2.csv
+2026-06-24 15:31:47,961 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,961 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:31:47,962 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:31:47,962 - __main__ - INFO - Test test_extra_spaces passed
+2026-06-24 15:31:47,962 - __main__ - INFO - Starting test: test_identical_headers
+2026-06-24 15:31:47,963 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,963 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 15:31:47,963 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,964 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,964 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_2.csv
+2026-06-24 15:31:47,964 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,964 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:31:47,965 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:31:47,965 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:31:47,965 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:31:47,965 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:31:47,966 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:31:47,966 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:31:47,966 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:31:47,966 - __main__ - INFO - Test test_identical_headers passed
+2026-06-24 15:31:47,967 - __main__ - INFO - Starting test: test_missing_header
+2026-06-24 15:31:47,967 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,968 - compare_headers - INFO - Read 6 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_1.csv
+2026-06-24 15:31:47,968 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,968 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,969 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_2.csv
+2026-06-24 15:31:47,969 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,969 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:31:47,969 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:31:47,969 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:31:47,970 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:31:47,970 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:31:47,970 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:31:47,970 - __main__ - INFO - Test test_missing_header passed
+2026-06-24 15:31:47,971 - __main__ - INFO - Starting test: test_read_csv_headers_basic
+2026-06-24 15:31:47,971 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:31:47,971 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 15:31:47,971 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:31:47,972 - __main__ - INFO - Test test_read_csv_headers_basic passed
+2026-06-24 15:31:47,972 - __main__ - INFO - All 6 tests passed successfully
+2026-06-24 15:32:00,637 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:32:00,637 - __main__ - INFO - Arguments received - Expected: Files_to_compare\expected_orders.csv, Actual: Files_to_compare\actual_orders.csv
+2026-06-24 15:32:00,638 - __main__ - INFO - Executing function: compare_csv_headers
+2026-06-24 15:32:00,638 - __main__ - INFO - Starting header comparison: Files_to_compare\expected_orders.csv vs Files_to_compare\actual_orders.csv
+2026-06-24 15:32:00,638 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 15:32:00,638 - __main__ - INFO - Read 7 headers from Files_to_compare\expected_orders.csv
+2026-06-24 15:32:00,638 - __main__ - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:32:00,638 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 15:32:00,639 - __main__ - INFO - Read 7 headers from Files_to_compare\actual_orders.csv
+2026-06-24 15:32:00,639 - __main__ - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:32:00,639 - __main__ - INFO - Executing function: find_only_in_first
+2026-06-24 15:32:00,639 - __main__ - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:32:00,639 - __main__ - INFO - Executing function: find_only_in_first
+2026-06-24 15:32:00,639 - __main__ - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:32:00,639 - __main__ - INFO - Executing function: find_common
+2026-06-24 15:32:00,640 - __main__ - INFO - Function find_common completed successfully
+2026-06-24 15:32:00,640 - __main__ - INFO - Executing function: check_order_preserved
+2026-06-24 15:32:00,640 - __main__ - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:32:00,640 - __main__ - INFO - Comparison results:
+2026-06-24 15:32:00,640 - __main__ - INFO -   Only in expected_orders.csv: ['amount', 'created_at', 'country']
+2026-06-24 15:32:00,640 - __main__ - INFO -   Only in actual_orders.csv: ['total_amount', 'processed_at', 'country_code']
+2026-06-24 15:32:00,640 - __main__ - INFO -   Common headers: ['order_id', 'customer_id', 'currency', 'status']
+2026-06-24 15:32:00,640 - __main__ - INFO -   Same order: True
+2026-06-24 15:32:00,640 - __main__ - INFO - Function compare_csv_headers completed successfully
+2026-06-24 15:32:00,640 - __main__ - INFO - CSV Header Comparison Tool completed successfully
+2026-06-24 15:33:03,407 - __main__ - INFO - Starting test suite execution
+2026-06-24 15:33:03,408 - __main__ - INFO - Running 6 tests
+2026-06-24 15:33:03,408 - __main__ - INFO - Starting test: test_different_order
+2026-06-24 15:33:03,409 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,409 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_1.csv
+2026-06-24 15:33:03,409 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,410 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,410 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_2.csv
+2026-06-24 15:33:03,410 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,410 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:33:03,411 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:33:03,411 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:33:03,411 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:33:03,411 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:33:03,411 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:33:03,412 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:33:03,412 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:33:03,412 - __main__ - INFO - Test test_different_order passed
+2026-06-24 15:33:03,413 - __main__ - INFO - Starting test: test_empty_common_headers
+2026-06-24 15:33:03,413 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:33:03,413 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:33:03,413 - __main__ - INFO - Test test_empty_common_headers passed
+2026-06-24 15:33:03,414 - __main__ - INFO - Starting test: test_extra_spaces
+2026-06-24 15:33:03,414 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,414 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_1.csv
+2026-06-24 15:33:03,415 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,415 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,415 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_2.csv
+2026-06-24 15:33:03,416 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,416 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:33:03,416 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:33:03,416 - __main__ - INFO - Test test_extra_spaces passed
+2026-06-24 15:33:03,417 - __main__ - INFO - Starting test: test_identical_headers
+2026-06-24 15:33:03,417 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,418 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 15:33:03,418 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,418 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,419 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_2.csv
+2026-06-24 15:33:03,419 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,419 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:33:03,419 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:33:03,419 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:33:03,420 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:33:03,420 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:33:03,420 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:33:03,420 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:33:03,420 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:33:03,421 - __main__ - INFO - Test test_identical_headers passed
+2026-06-24 15:33:03,421 - __main__ - INFO - Starting test: test_missing_header
+2026-06-24 15:33:03,421 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,422 - compare_headers - INFO - Read 6 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_1.csv
+2026-06-24 15:33:03,422 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,422 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,423 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_2.csv
+2026-06-24 15:33:03,423 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,423 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:33:03,424 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:33:03,424 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:33:03,424 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:33:03,424 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:33:03,424 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:33:03,425 - __main__ - INFO - Test test_missing_header passed
+2026-06-24 15:33:03,425 - __main__ - INFO - Starting test: test_read_csv_headers_basic
+2026-06-24 15:33:03,425 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:33:03,426 - compare_headers - INFO - Read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 15:33:03,426 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:33:03,426 - __main__ - INFO - Test test_read_csv_headers_basic passed
+2026-06-24 15:33:03,427 - __main__ - INFO - All 6 tests passed successfully
+2026-06-24 15:41:24,778 - __main__ - INFO - Starting test suite execution
+2026-06-24 15:41:24,778 - __main__ - INFO - Running 9 tests
+2026-06-24 15:41:24,779 - __main__ - INFO - Starting test: test_different_order
+2026-06-24 15:41:24,780 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,780 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_1.csv
+2026-06-24 15:41:24,781 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,781 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,782 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_2.csv
+2026-06-24 15:41:24,782 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,782 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:41:24,782 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:41:24,783 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:41:24,783 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:41:24,783 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:41:24,783 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:41:24,784 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:41:24,784 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:41:24,784 - __main__ - INFO - Test test_different_order passed
+2026-06-24 15:41:24,785 - __main__ - INFO - Starting test: test_empty_common_headers
+2026-06-24 15:41:24,785 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:41:24,785 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:41:24,786 - __main__ - INFO - Test test_empty_common_headers passed
+2026-06-24 15:41:24,786 - __main__ - INFO - Starting test: test_empty_file
+2026-06-24 15:41:24,786 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,787 - compare_headers - ERROR - Empty file: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_file.csv' has no content
+2026-06-24 15:41:24,787 - compare_headers - ERROR - Error: Invalid CSV file - Empty file: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_file.csv' has no content
+2026-06-24 15:41:24,788 - __main__ - INFO - Test test_empty_file passed
+2026-06-24 15:41:24,788 - __main__ - INFO - Starting test: test_empty_headers
+2026-06-24 15:41:24,789 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,789 - compare_headers - ERROR - No valid headers: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_headers.csv' has only whitespace/empty headers
+2026-06-24 15:41:24,790 - compare_headers - ERROR - Error: Invalid CSV file - No valid headers: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_headers.csv' has only whitespace/empty headers
+2026-06-24 15:41:24,790 - __main__ - INFO - Test test_empty_headers passed
+2026-06-24 15:41:24,791 - __main__ - INFO - Starting test: test_extra_spaces
+2026-06-24 15:41:24,791 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,792 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_1.csv
+2026-06-24 15:41:24,792 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,792 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,793 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_2.csv
+2026-06-24 15:41:24,793 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,794 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:41:24,794 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:41:24,794 - __main__ - INFO - Test test_extra_spaces passed
+2026-06-24 15:41:24,795 - __main__ - INFO - Starting test: test_file_not_found
+2026-06-24 15:41:24,795 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,795 - compare_headers - ERROR - File not found: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\nonexistent_file.csv' does not exist
+2026-06-24 15:41:24,796 - compare_headers - ERROR - Error: File not found - File not found: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\nonexistent_file.csv' does not exist
+2026-06-24 15:41:24,796 - __main__ - INFO - Test test_file_not_found passed
+2026-06-24 15:41:24,796 - __main__ - INFO - Starting test: test_identical_headers
+2026-06-24 15:41:24,797 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,798 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 15:41:24,798 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,798 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,799 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_2.csv
+2026-06-24 15:41:24,799 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,800 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:41:24,800 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:41:24,800 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:41:24,800 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:41:24,801 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:41:24,801 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:41:24,801 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 15:41:24,801 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:41:24,802 - __main__ - INFO - Test test_identical_headers passed
+2026-06-24 15:41:24,802 - __main__ - INFO - Starting test: test_missing_header
+2026-06-24 15:41:24,802 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,803 - compare_headers - INFO - Successfully read 6 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_1.csv
+2026-06-24 15:41:24,803 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,804 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,804 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_2.csv
+2026-06-24 15:41:24,805 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,805 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:41:24,805 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:41:24,805 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 15:41:24,806 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:41:24,806 - compare_headers - INFO - Executing function: find_common
+2026-06-24 15:41:24,806 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 15:41:24,807 - __main__ - INFO - Test test_missing_header passed
+2026-06-24 15:41:24,807 - __main__ - INFO - Starting test: test_read_csv_headers_basic
+2026-06-24 15:41:24,807 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:24,808 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 15:41:24,808 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:41:24,809 - __main__ - INFO - Test test_read_csv_headers_basic passed
+2026-06-24 15:41:24,809 - __main__ - INFO - All 9 tests passed successfully
+2026-06-24 15:41:35,532 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:41:35,533 - __main__ - ERROR - Missing required arguments
+2026-06-24 15:41:42,664 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:41:42,664 - __main__ - INFO - Arguments received - Expected: nonexistent1.csv, Actual: nonexistent2.csv
+2026-06-24 15:41:42,665 - __main__ - INFO - Executing function: compare_csv_headers
+2026-06-24 15:41:42,665 - __main__ - INFO - Starting header comparison: nonexistent1.csv vs nonexistent2.csv
+2026-06-24 15:41:42,665 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:42,665 - __main__ - ERROR - File not found: 'nonexistent1.csv' does not exist
+2026-06-24 15:41:42,666 - __main__ - ERROR - Error: File not found - File not found: 'nonexistent1.csv' does not exist
+2026-06-24 15:41:49,640 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:41:49,640 - __main__ - INFO - Arguments received - Expected: test_data\empty_file.csv, Actual: Files_to_compare\expected_orders.csv
+2026-06-24 15:41:49,640 - __main__ - INFO - Executing function: compare_csv_headers
+2026-06-24 15:41:49,641 - __main__ - INFO - Starting header comparison: test_data\empty_file.csv vs Files_to_compare\expected_orders.csv
+2026-06-24 15:41:49,641 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:49,641 - __main__ - ERROR - Empty file: 'test_data\empty_file.csv' has no content
+2026-06-24 15:41:49,641 - __main__ - ERROR - Error: Invalid CSV file - Empty file: 'test_data\empty_file.csv' has no content
+2026-06-24 15:41:56,015 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:41:56,016 - __main__ - INFO - Arguments received - Expected: test_data\empty_headers.csv, Actual: Files_to_compare\expected_orders.csv
+2026-06-24 15:41:56,016 - __main__ - INFO - Executing function: compare_csv_headers
+2026-06-24 15:41:56,016 - __main__ - INFO - Starting header comparison: test_data\empty_headers.csv vs Files_to_compare\expected_orders.csv
+2026-06-24 15:41:56,016 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 15:41:56,017 - __main__ - ERROR - No valid headers: 'test_data\empty_headers.csv' has only whitespace/empty headers
+2026-06-24 15:41:56,017 - __main__ - ERROR - Error: Invalid CSV file - No valid headers: 'test_data\empty_headers.csv' has only whitespace/empty headers
+2026-06-24 15:42:02,102 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:42:02,102 - __main__ - ERROR - Too many arguments provided
+2026-06-24 15:42:13,077 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:42:13,078 - __main__ - INFO - Arguments received - Expected: Files_to_compare\expected_orders.csv, Actual: Files_to_compare\expected_orders.csv
+2026-06-24 15:42:13,078 - __main__ - ERROR - Cannot compare a file with itself
+2026-06-24 15:42:23,091 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 15:42:23,091 - __main__ - INFO - Arguments received - Expected: Files_to_compare\expected_orders.csv, Actual: Files_to_compare\actual_orders.csv
+2026-06-24 15:42:23,091 - __main__ - INFO - Executing function: compare_csv_headers
+2026-06-24 15:42:23,091 - __main__ - INFO - Starting header comparison: Files_to_compare\expected_orders.csv vs Files_to_compare\actual_orders.csv
+2026-06-24 15:42:23,091 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 15:42:23,092 - __main__ - INFO - Successfully read 7 headers from Files_to_compare\expected_orders.csv
+2026-06-24 15:42:23,092 - __main__ - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:42:23,093 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 15:42:23,093 - __main__ - INFO - Successfully read 7 headers from Files_to_compare\actual_orders.csv
+2026-06-24 15:42:23,093 - __main__ - INFO - Function read_csv_headers completed successfully
+2026-06-24 15:42:23,094 - __main__ - INFO - Executing function: find_only_in_first
+2026-06-24 15:42:23,094 - __main__ - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:42:23,094 - __main__ - INFO - Executing function: find_only_in_first
+2026-06-24 15:42:23,094 - __main__ - INFO - Function find_only_in_first completed successfully
+2026-06-24 15:42:23,094 - __main__ - INFO - Executing function: find_common
+2026-06-24 15:42:23,094 - __main__ - INFO - Function find_common completed successfully
+2026-06-24 15:42:23,094 - __main__ - INFO - Executing function: check_order_preserved
+2026-06-24 15:42:23,094 - __main__ - INFO - Function check_order_preserved completed successfully
+2026-06-24 15:42:23,095 - __main__ - INFO - Comparison results:
+2026-06-24 15:42:23,095 - __main__ - INFO -   Only in expected_orders.csv: ['amount', 'created_at', 'country']
+2026-06-24 15:42:23,095 - __main__ - INFO -   Only in actual_orders.csv: ['total_amount', 'processed_at', 'country_code']
+2026-06-24 15:42:23,095 - __main__ - INFO -   Common headers: ['order_id', 'customer_id', 'currency', 'status']
+2026-06-24 15:42:23,095 - __main__ - INFO -   Same order: True
+2026-06-24 15:42:23,095 - __main__ - INFO - Function compare_csv_headers completed successfully
+2026-06-24 15:42:23,095 - __main__ - INFO - CSV Header Comparison Tool completed successfully
+2026-06-24 16:46:23,357 - __main__ - INFO - Starting CSV Header Comparison Tool
+2026-06-24 16:46:23,357 - __main__ - INFO - Arguments received - Expected: expected_orders.csv, Actual: actual_orders.csv
+2026-06-24 16:46:23,357 - __main__ - INFO - Executing function: compare_csv_headers
+2026-06-24 16:46:23,358 - __main__ - INFO - Starting header comparison: expected_orders.csv vs actual_orders.csv
+2026-06-24 16:46:23,358 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 16:46:23,358 - __main__ - INFO - Successfully read 7 headers from expected_orders.csv
+2026-06-24 16:46:23,358 - __main__ - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:46:23,358 - __main__ - INFO - Executing function: read_csv_headers
+2026-06-24 16:46:23,359 - __main__ - INFO - Successfully read 7 headers from actual_orders.csv
+2026-06-24 16:46:23,359 - __main__ - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:46:23,359 - __main__ - INFO - Executing function: find_only_in_first
+2026-06-24 16:46:23,359 - __main__ - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:46:23,359 - __main__ - INFO - Executing function: find_only_in_first
+2026-06-24 16:46:23,360 - __main__ - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:46:23,360 - __main__ - INFO - Executing function: find_common
+2026-06-24 16:46:23,360 - __main__ - INFO - Function find_common completed successfully
+2026-06-24 16:46:23,360 - __main__ - INFO - Executing function: check_order_preserved
+2026-06-24 16:46:23,360 - __main__ - INFO - Function check_order_preserved completed successfully
+2026-06-24 16:46:23,360 - __main__ - INFO - Comparison results:
+2026-06-24 16:46:23,360 - __main__ - INFO -   Only in expected_orders.csv: ['amount', 'created_at', 'country']
+2026-06-24 16:46:23,360 - __main__ - INFO -   Only in actual_orders.csv: ['total_amount', 'processed_at', 'country_code']
+2026-06-24 16:46:23,361 - __main__ - INFO -   Common headers: ['order_id', 'customer_id', 'currency', 'status']
+2026-06-24 16:46:23,361 - __main__ - INFO -   Same order: True
+2026-06-24 16:46:23,361 - __main__ - INFO - Function compare_csv_headers completed successfully
+2026-06-24 16:46:23,361 - __main__ - INFO - CSV Header Comparison Tool completed successfully
+2026-06-24 16:48:07,363 - __main__ - INFO - Starting test suite execution
+2026-06-24 16:48:07,364 - __main__ - INFO - Running 9 tests
+2026-06-24 16:48:07,364 - __main__ - INFO - Starting test: test_different_order
+2026-06-24 16:48:07,364 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,365 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_1.csv
+2026-06-24 16:48:07,365 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,365 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,365 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\different_order_2.csv
+2026-06-24 16:48:07,366 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,366 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 16:48:07,366 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:48:07,366 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 16:48:07,366 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:48:07,366 - compare_headers - INFO - Executing function: find_common
+2026-06-24 16:48:07,366 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 16:48:07,366 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 16:48:07,367 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 16:48:07,367 - __main__ - INFO - Test test_different_order passed
+2026-06-24 16:48:07,367 - __main__ - INFO - Starting test: test_empty_common_headers
+2026-06-24 16:48:07,367 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 16:48:07,367 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 16:48:07,368 - __main__ - INFO - Test test_empty_common_headers passed
+2026-06-24 16:48:07,368 - __main__ - INFO - Starting test: test_empty_file
+2026-06-24 16:48:07,368 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,368 - compare_headers - ERROR - Empty file: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_file.csv' has no content
+2026-06-24 16:48:07,368 - compare_headers - ERROR - Error: Invalid CSV file - Empty file: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_file.csv' has no content
+2026-06-24 16:48:07,369 - __main__ - INFO - Test test_empty_file passed
+2026-06-24 16:48:07,369 - __main__ - INFO - Starting test: test_empty_headers
+2026-06-24 16:48:07,369 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,370 - compare_headers - ERROR - No valid headers: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_headers.csv' has only whitespace/empty headers
+2026-06-24 16:48:07,370 - compare_headers - ERROR - Error: Invalid CSV file - No valid headers: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\empty_headers.csv' has only whitespace/empty headers
+2026-06-24 16:48:07,370 - __main__ - INFO - Test test_empty_headers passed
+2026-06-24 16:48:07,370 - __main__ - INFO - Starting test: test_extra_spaces
+2026-06-24 16:48:07,371 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,371 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_1.csv
+2026-06-24 16:48:07,371 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,371 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,372 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\extra_spaces_2.csv
+2026-06-24 16:48:07,372 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,372 - compare_headers - INFO - Executing function: find_common
+2026-06-24 16:48:07,372 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 16:48:07,373 - __main__ - INFO - Test test_extra_spaces passed
+2026-06-24 16:48:07,373 - __main__ - INFO - Starting test: test_file_not_found
+2026-06-24 16:48:07,373 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,373 - compare_headers - ERROR - File not found: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\nonexistent_file.csv' does not exist
+2026-06-24 16:48:07,374 - compare_headers - ERROR - Error: File not found - File not found: 'C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\nonexistent_file.csv' does not exist
+2026-06-24 16:48:07,374 - __main__ - INFO - Test test_file_not_found passed
+2026-06-24 16:48:07,374 - __main__ - INFO - Starting test: test_identical_headers
+2026-06-24 16:48:07,374 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,375 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 16:48:07,375 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,375 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,375 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_2.csv
+2026-06-24 16:48:07,376 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,376 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 16:48:07,376 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:48:07,376 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 16:48:07,376 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:48:07,376 - compare_headers - INFO - Executing function: find_common
+2026-06-24 16:48:07,376 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 16:48:07,376 - compare_headers - INFO - Executing function: check_order_preserved
+2026-06-24 16:48:07,376 - compare_headers - INFO - Function check_order_preserved completed successfully
+2026-06-24 16:48:07,377 - __main__ - INFO - Test test_identical_headers passed
+2026-06-24 16:48:07,377 - __main__ - INFO - Starting test: test_missing_header
+2026-06-24 16:48:07,377 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,378 - compare_headers - INFO - Successfully read 6 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_1.csv
+2026-06-24 16:48:07,378 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,378 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,378 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\missing_header_2.csv
+2026-06-24 16:48:07,378 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,379 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 16:48:07,379 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:48:07,379 - compare_headers - INFO - Executing function: find_only_in_first
+2026-06-24 16:48:07,379 - compare_headers - INFO - Function find_only_in_first completed successfully
+2026-06-24 16:48:07,379 - compare_headers - INFO - Executing function: find_common
+2026-06-24 16:48:07,379 - compare_headers - INFO - Function find_common completed successfully
+2026-06-24 16:48:07,379 - __main__ - INFO - Test test_missing_header passed
+2026-06-24 16:48:07,379 - __main__ - INFO - Starting test: test_read_csv_headers_basic
+2026-06-24 16:48:07,380 - compare_headers - INFO - Executing function: read_csv_headers
+2026-06-24 16:48:07,380 - compare_headers - INFO - Successfully read 5 headers from C:\Users\Vignesh\OneDrive\Documents\Interview_task\CSV_header_comparison_tool\test_data\identical_1.csv
+2026-06-24 16:48:07,380 - compare_headers - INFO - Function read_csv_headers completed successfully
+2026-06-24 16:48:07,380 - __main__ - INFO - Test test_read_csv_headers_basic passed
+2026-06-24 16:48:07,381 - __main__ - INFO - All 9 tests passed successfully

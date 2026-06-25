@@ -1,0 +1,3 @@
+order_id, customer_id , amount, currency,status
+1,C001,100.50,GBP,PAID
+2,C002,40.00,GBP,PENDING
